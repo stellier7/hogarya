@@ -63,6 +63,13 @@ export const zones: Zone[] = [
     image: "/zones/valle-de-angeles.jpg",
     summary: "Municipio del departamento de Francisco Morazán, al oriente del Distrito Central.",
   },
+  {
+    slug: "santa-ana",
+    city: "Santa Ana",
+    department: "Francisco Morazán",
+    image: "/zones/santa-ana.jpg",
+    summary: "Municipio del departamento de Francisco Morazán. Cerro de Hula queda en esta jurisdicción.",
+  },
 ];
 
 export function findZone(slug: string | undefined): Zone | undefined {
