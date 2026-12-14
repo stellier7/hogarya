@@ -23,15 +23,22 @@ export const metadata: Metadata = {
   },
   description,
   applicationName: siteName,
+  icons: {
+    icon: [
+      { url: "/brand/mark.svg", type: "image/svg+xml" },
+      { url: "/brand/mark.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/brand/apple-touch.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     type: "website",
     locale: "es_HN",
     siteName,
     title: `${siteName} — ${slogan}`,
     description,
-    images: [{ url: "/demo/hero.jpg", alt: "Fotografía de referencia de una casa. No es un inmueble de Hogar Ya." }],
+    images: [{ url: "/brand/og.png", width: 1200, height: 630, alt: "Hogar Ya" }],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: { card: "summary_large_image", images: ["/brand/og.png"] },
 };
 
 export const viewport: Viewport = {

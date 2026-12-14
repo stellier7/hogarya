@@ -20,7 +20,7 @@ export default function BrandPage() {
       <p className="kicker">Identidad provisional</p>
       <h1 className="enter display mt-3 text-5xl text-forest">Sistema visual de Hogar Ya</h1>
       <p className="mt-4 max-w-2xl text-sm leading-6">
-        El símbolo es un volumen arquitectónico provisional. Cuando exista el SVG oficial, se reemplaza el componente del logo sin cambiar el resto del sitio. No hay teléfono, correo ni usuario de Instagram confirmados.
+        El símbolo es una H que también es una casa, en marfil sobre el cuadrado bosque. Ese cuadrado es el favicon. No hay teléfono, correo ni usuario de Instagram confirmados.
       </p>
 
       <section className="mt-14 grid gap-8 border-t border-line pt-10 md:grid-cols-3">
